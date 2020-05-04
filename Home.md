@@ -1,8 +1,10 @@
 # Welcome to the isaquielfernandes.github.io wiki!
 
-## SOLID
-1. SRP
-2. OCP
-3. LP
-4. ISP
-5. DIP
+### The SOLID Principles are as follows:
+
+* Single Responsibility Principle (SRP)
+* Open/Closed Principle (OCP)
+* Liskov Substitution Principle (LSP)
+* Interface Segregation Principle (ISP)
+* Dependency Inversion Principle (DIP)
+
